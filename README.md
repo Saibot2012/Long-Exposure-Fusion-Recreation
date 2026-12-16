@@ -1,5 +1,5 @@
 # Long-Exposure Fusion
-
+> This project extends an existing long-exposure fusion pipeline originally developed by [Thomas Pont](https://github.com/ThomasMPont) at the LIGM lab (ESIEE Paris / Université Gustave Eiffel). My work: getting the pipeline running end to end (including replacing the external FFmpeg dependency with OpenCV video decoding), replacing SAM2 with an interactive Higra watershed segmenter, adding mask-based hybrid fusion, building per-pixel frame-count and weight heatmaps, adding `--start`/`--end` options to fuse only part of a video, and evaluating sharpness retention (≈92% vs ≈52% for uniform fusion).
 
 ## Introduction
 
